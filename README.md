@@ -1,8 +1,10 @@
 # Homelab: Proxmox, OPNsense, Kali and Metasploitable
 
-This is my home lab for learning virtualization, networking and security. It runs on an old desktop a friend gave me, which I turned into a Proxmox host. Everything in the lab sits behind its own OPNsense firewall on a separate network, so I can break things and run scans without touching my home network.
+This is my new home lab for virtualization, networking and security. It runs on an old desktop a friend gave me, which I turned into a Proxmox host. Everything in the lab sits behind its own OPNsense firewall on a separate network, so I can break things and run scans without touching my home network.
 
-I wrote this README partly as documentation and partly as a log of what went wrong. A lot went wrong. That turned out to be the most useful part.
+I wrote this README partly as documentation and partly as a log of what went wrong. A lot went wrong. That turned out to be the most useful part. 
+
+Feel free to ask me any questions. I'm very knowledgeable about virtualization, as it's my area of specialization 
 
 ![OPNsense dashboard](images/01-opnsense-dashboard.png)
 
